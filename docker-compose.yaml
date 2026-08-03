@@ -12,6 +12,9 @@ services:
     build: .
     # container_name: backend
     image: backend
+    deploy:
+      replicas: 3
+
     # ports:
     #   - "4000:4000"
     depends_on:
