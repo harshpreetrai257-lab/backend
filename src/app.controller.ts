@@ -9,6 +9,7 @@ export class AppController {
   getHello() {
     return {
       hostname: process.env.HOSTNAME,
+      taskName: process.env.TASK_NAME,
     };
   }
 }

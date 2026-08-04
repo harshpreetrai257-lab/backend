@@ -12,11 +12,11 @@ services:
     build: .
     # container_name: backend
     image: backend
+    environment:
+      TASK_NAME: "{{.Task.Name}}"
+      SERVICE_NAME: "{{.Service.Name}}"
     deploy:
       replicas: 3
-
-    # ports:
-    #   - "4000:4000"
     depends_on:
       - postgres
 
